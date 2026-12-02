@@ -1,7 +1,7 @@
 {
   "name": "openpod",
   "displayName": "OpenPod",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "description": "Catch up on an OpenPod pod, find cited context in its shared memory and documents, and draft or post an update you ask for, through the hosted OpenPod MCP server.",
   "author": {
     "name": "Fund Launch Labs, Inc.",
