@@ -32,7 +32,7 @@ Choose the narrowest tool:
 
 ## 3. Answer with citations
 
-- Cite each fact with the `source.id` the result gave: a `memory_id` for memory results, a `document_id` (and its title) for documents. Use the ids exactly as returned; never shorten or invent one.
+- Cite each fact with the id in the result's `source`: a `memory_id` for memory results, a `document_id` (and its title) for documents. Use the ids exactly as returned; never shorten or invent one.
 - If nothing relevant was found, say that and name the scope and queries you tried. Don't fill the gap with guesses.
 - Make clear which facts came from OpenPod and which come from you.
 

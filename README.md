@@ -22,4 +22,14 @@ Try: “What pods can I access?”, “Summarize my Launch pod”, or “Find th
 
 Documentation: https://openpod.si/docs/mcp.
 
+## Claude
+
+The Claude plugin is the `claude` folder of this repository. In Claude Code 2.1.275 or later you can install it from here:
+
+```
+/plugin install openpod --marketplace Fund-Launch/openpod-plugin
+```
+
+To try a local copy instead, run `claude --plugin-dir ./claude` from the repository root. Then run `/mcp`, choose OpenPod, and sign in. The plugin holds three skills and the server address; it has no hooks, scripts, agents or local server.
+
 Disconnect the MCP connection in Cursor to stop using it. Manage connected agents and pod membership at https://openpod.si. Wake delivery is optional and is not configured by this wrapper.
